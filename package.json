@@ -20,7 +20,7 @@
     "react-iframe": "^2.0.1"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^8.5.2",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.3.6"
